@@ -1,55 +1,260 @@
-<!DOCTYPE html><html lang="en">
+<!DOCTYPE html>
+<html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0"><title>DealNest - Best Online Deals & Offers</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>DealNest - Best Online Deals & Offers</title>
 <meta name="description" content="Discover the best online deals, discounts and shopping offers at DealNest.">
-<meta name="google-site-verification" content="aBYtqeIt-oFbmktrB6DxVpyYVQ2Bc62IRi_cz8mSRBE"><script async src="https://www.googletagmanager.com/gtag/js?id=G-R4CM5MSK04"></script><script>
+
+<meta name="google-site-verification" content="aBYtqeIt-oFbmktrB6DxVpyYVQ2Bc62IRi_cz8mSRBE">
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-R4CM5MSK04"></script>
+<script>
 window.dataLayer=window.dataLayer||[];
 function gtag(){dataLayer.push(arguments);}
 gtag('js',new Date());
 gtag('config','G-R4CM5MSK04');
-</script><style>
+</script>
+
+<style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,Helvetica,sans-serif;background:#f5f6f8;color:#171717;line-height:1.5}
+
+body{
+font-family:Arial,Helvetica,sans-serif;
+background:#f5f6f8;
+color:#171717;
+line-height:1.5
+}
+
 a{text-decoration:none;color:inherit}
-header{position:sticky;top:0;z-index:1000;background:#111;color:white;box-shadow:0 2px 12px #0003}
-.nav{max-width:1200px;margin:auto;padding:14px 18px;display:flex;align-items:center;gap:18px}
-.logo{font-size:26px;font-weight:800;white-space:nowrap}
+
+header{
+position:sticky;
+top:0;
+z-index:1000;
+background:#111;
+color:white;
+box-shadow:0 2px 12px #0003
+}
+
+.nav{
+max-width:1200px;
+margin:auto;
+padding:14px 18px;
+display:flex;
+align-items:center;
+gap:18px
+}
+
+.logo{
+font-size:26px;
+font-weight:800;
+white-space:nowrap
+}
+
 .logo span{color:#ffb000}
+
 .search-wrap{flex:1}
-#searchInput{width:100%;padding:12px 16px;border:0;border-radius:25px;font-size:15px;outline:none}
-.hero{background:linear-gradient(135deg,#171717,#343434);color:white;text-align:center;padding:48px 18px}
-.hero h1{font-size:clamp(30px,6vw,52px);margin-bottom:10px}
+
+#searchInput{
+width:100%;
+padding:12px 16px;
+border:0;
+border-radius:25px;
+font-size:15px;
+outline:none
+}
+
+.hero{
+background:linear-gradient(135deg,#171717,#343434);
+color:white;
+text-align:center;
+padding:48px 18px
+}
+
+.hero h1{
+font-size:clamp(30px,6vw,52px);
+margin-bottom:10px
+}
+
 .hero p{color:#ddd;max-width:680px;margin:auto}
-.container{max-width:1200px;margin:auto;padding:28px 18px 45px}
-.section-title{text-align:center;font-size:28px;margin-bottom:20px}
-.filters{display:flex;flex-wrap:wrap;justify-content:center;gap:9px;margin-bottom:28px}
-.filter-btn{border:1px solid #ddd;background:white;padding:9px 15px;border-radius:22px;cursor:pointer;font-weight:600}
-.filter-btn:hover,.filter-btn.active{background:#111;color:white;border-color:#111}
-.products{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.card{background:white;border-radius:15px;overflow:hidden;box-shadow:0 3px 14px #00000014;display:flex;flex-direction:column;transition:.2s}
-.card:hover{transform:translateY(-4px);box-shadow:0 8px 24px #00000020}
-.image-box{height:245px;background:#f3f3f3;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
-.image-box img{width:100%;height:100%;object-fit:cover;display:block}
-.badge{position:absolute;top:11px;left:11px;background:#e53935;color:white;padding:6px 9px;border-radius:8px;font-size:12px;font-weight:800}
-.card-body{padding:15px;display:flex;flex-direction:column;flex:1}
-.category{font-size:11px;text-transform:uppercase;letter-spacing:.7px;color:#777;font-weight:700;margin-bottom:5px}
-.card h3{font-size:17px;line-height:1.3;margin-bottom:7px}
-.desc{font-size:13px;color:#666;margin-bottom:11px;min-height:38px}
-.price-row{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-top:auto}
-.price{font-size:22px;font-weight:800;color:#111}
-.old-price{text-decoration:line-through;color:#999;font-size:14px}
-.discount{color:#198754;font-size:13px;font-weight:800}
-.shop-btn{display:block;text-align:center;background:#ffb000;color:#111;font-weight:800;padding:11px;border-radius:9px;margin-top:13px}
+
+.container{
+max-width:1200px;
+margin:auto;
+padding:28px 18px 45px
+}
+
+.section-title{
+text-align:center;
+font-size:28px;
+margin-bottom:20px
+}
+
+.filters{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:9px;
+margin-bottom:28px
+}
+
+.filter-btn{
+border:1px solid #ddd;
+background:white;
+padding:9px 15px;
+border-radius:22px;
+cursor:pointer;
+font-weight:600
+}
+
+.filter-btn:hover,.filter-btn.active{
+background:#111;
+color:white;
+border-color:#111
+}
+
+.products{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:18px
+}
+
+.card{
+background:white;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 3px 14px #00000014;
+display:flex;
+flex-direction:column;
+transition:.2s
+}
+
+.card:hover{
+transform:translateY(-4px);
+box-shadow:0 8px 24px #00000020
+}
+
+.image-box{
+height:245px;
+background:#f3f3f3;
+position:relative;
+display:flex;
+align-items:center;
+justify-content:center;
+overflow:hidden
+}
+
+.image-box img{
+width:100%;
+height:100%;
+object-fit:contain;
+display:block
+}
+
+.badge{
+position:absolute;
+top:11px;
+left:11px;
+background:#e53935;
+color:white;
+padding:6px 9px;
+border-radius:8px;
+font-size:12px;
+font-weight:800
+}
+
+.card-body{
+padding:15px;
+display:flex;
+flex-direction:column;
+flex:1
+}
+
+.category{
+font-size:11px;
+text-transform:uppercase;
+letter-spacing:.7px;
+color:#777;
+font-weight:700;
+margin-bottom:5px
+}
+
+.card h3{
+font-size:17px;
+line-height:1.3;
+margin-bottom:7px
+}
+
+.desc{
+font-size:13px;
+color:#666;
+margin-bottom:11px;
+min-height:38px
+}
+
+.price-row{
+display:flex;
+align-items:center;
+gap:9px;
+flex-wrap:wrap;
+margin-top:auto
+}
+
+.price{
+font-size:22px;
+font-weight:800;
+color:#111
+}
+
+.old-price{
+text-decoration:line-through;
+color:#999;
+font-size:14px
+}
+
+.discount{
+color:#198754;
+font-size:13px;
+font-weight:800
+}
+
+.shop-btn{
+display:block;
+text-align:center;
+background:#ffb000;
+color:#111;
+font-weight:800;
+padding:11px;
+border-radius:9px;
+margin-top:13px
+}
+
 .shop-btn:hover{background:#ffca3a}
-.empty{text-align:center;display:none;padding:35px;color:#777;grid-column:1/-1}
-footer{background:#111;color:#ddd;text-align:center;padding:25px 18px}
+
+.empty{
+text-align:center;
+display:none;
+padding:35px;
+color:#777;
+grid-column:1/-1
+}
+
+footer{
+background:#111;
+color:#ddd;
+text-align:center;
+padding:25px 18px
+}
+
 footer strong{color:white}
 footer p{font-size:13px;margin-top:6px}
 
 @media(max-width:1000px){
 .products{grid-template-columns:repeat(3,1fr)}
 }
+
 @media(max-width:700px){
 .nav{flex-wrap:wrap}
 .logo{width:100%;text-align:center}
@@ -60,6 +265,7 @@ footer p{font-size:13px;margin-top:6px}
 .desc{font-size:12px}
 .price{font-size:19px}
 }
+
 @media(max-width:430px){
 .products{grid-template-columns:1fr 1fr}
 .image-box{height:175px}
@@ -67,25 +273,47 @@ footer p{font-size:13px;margin-top:6px}
 .container{padding-left:12px;padding-right:12px}
 .filter-btn{font-size:12px;padding:8px 11px}
 }
-</style></head><body><header>
+</style>
+</head>
+
+<body>
+
+<header>
 <div class="nav">
 <div class="logo">Deal<span>Nest</span></div>
 <div class="search-wrap">
 <input id="searchInput" type="search" placeholder="Search products..." aria-label="Search products">
 </div>
 </div>
-</header><section class="hero">
+</header>
+
+<section class="hero">
 <h1>Best Deals, All in One Place</h1>
 <p>Explore hand-picked fashion and electronics deals at attractive prices.</p>
-</section><main class="container"><h2 class="section-title">Today's Deals</h2><div class="filters">
+</section>
+
+<main class="container">
+
+<h2 class="section-title">Today's Deals</h2>
+
+<div class="filters">
 <button class="filter-btn active" data-category="all">All</button>
 <button class="filter-btn" data-category="electronics">Electronics</button>
 <button class="filter-btn" data-category="fashion">Fashion</button>
-</div><div class="products" id="productGrid"></div></main><footer>
+<button class="filter-btn" data-category="hoodies">Hoodies</button>
+</div>
+
+<div class="products" id="productGrid"></div>
+
+</main>
+
+<footer>
 <strong>DealNest</strong>
 <p>As an Amazon Associate I earn from qualifying purchases.</p>
 <p>Deals and offers collected in one place. Prices and availability may change on the retailer's website.</p>
-</footer><script>
+</footer>
+
+<script>
 
 const products=[
 
@@ -107,7 +335,13 @@ const products=[
 
 ["fashion","Beige & Pink T-Shirt Combo","Minimal casual T-shirts in soft beige and pink shades.","1,299","4,399","70","B06jOPGHk"],
 
-["fashion","White Wide-Leg Jeans","Clean white wide-leg denim for a relaxed modern look.","664","1,299","49","B08HqUIjl"]
+["fashion","White Wide-Leg Jeans","Clean white wide-leg denim for a relaxed modern look.","664","1,299","49","B08HqUIjl"],
+
+// NEW HOODIES
+
+["hoodies","Alan Jones Black Zipper Hoodie","Men's solid black hooded sweatshirt with ribbed hem, lined hood and side pockets.","599","","0","B01Om9akN"],
+
+["hoodies","TAGAS Green Zip-Up Hoodie","Unisex green cotton-blend hoodie with drawstring and front zip.","649","","0","B0bPxRqF6"]
 
 ];
 
@@ -134,9 +368,14 @@ card.dataset.name=name.toLowerCase();
 card.innerHTML=`
 
 <div class="image-box">
-<span class="badge">${discount}% OFF</span>
-<img src="product-${number}.jpg" alt="${name}" loading="lazy"
+
+${discount>0?`<span class="badge">${discount}% OFF</span>`:""}
+
+<img src="product-${number}.jpg"
+alt="${name}"
+loading="lazy"
 onerror="this.style.display='none';this.parentElement.style.background='#e5e5e5';">
+
 </div>
 
 <div class="card-body">
@@ -148,12 +387,19 @@ onerror="this.style.display='none';this.parentElement.style.background='#e5e5e5'
 <p class="desc">${description}</p>
 
 <div class="price-row">
+
 <span class="price">₹${price}</span>
-<span class="old-price">₹${oldPrice}</span>
-<span class="discount">${discount}% OFF</span>
+
+${oldPrice?`<span class="old-price">₹${oldPrice}</span>`:""}
+
 </div>
 
-<a class="shop-btn" href="https://link.amazon/${asin}" target="_blank" rel="nofollow sponsored noopener">Shop Now</a>
+<a class="shop-btn"
+href="https://link.amazon/${asin}"
+target="_blank"
+rel="nofollow sponsored noopener">
+Shop Now
+</a>
 
 </div>
 `;
@@ -219,5 +465,7 @@ searchInput.addEventListener("input",filterProducts);
 
 filterProducts();
 
-</script></body>
+</script>
+
+</body>
 </html>

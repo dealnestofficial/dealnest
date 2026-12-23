@@ -46,9 +46,27 @@ header{position:sticky;top:0;z-index:1000;background:#111;color:white;box-shadow
 footer{background:#111;color:#ddd;text-align:center;padding:25px 18px}
 footer strong{color:white}
 footer p{font-size:13px;margin-top:6px}
-@media(max-width:1000px){.products{grid-template-columns:repeat(3,1fr)}}
-@media(max-width:700px){.nav{flex-wrap:wrap}.logo{width:100%;text-align:center}.products{grid-template-columns:repeat(2,1fr);gap:12px}.image-box{height:210px}.card-body{padding:12px}.card h3{font-size:15px}.desc{font-size:12px}.price{font-size:19px}}
-@media(max-width:430px){.products{grid-template-columns:1fr 1fr}.image-box{height:175px}.hero{padding:35px 15px}.container{padding-left:12px;padding-right:12px}.filter-btn{font-size:12px;padding:8px 11px}}
+
+@media(max-width:1000px){
+.products{grid-template-columns:repeat(3,1fr)}
+}
+@media(max-width:700px){
+.nav{flex-wrap:wrap}
+.logo{width:100%;text-align:center}
+.products{grid-template-columns:repeat(2,1fr);gap:12px}
+.image-box{height:210px}
+.card-body{padding:12px}
+.card h3{font-size:15px}
+.desc{font-size:12px}
+.price{font-size:19px}
+}
+@media(max-width:430px){
+.products{grid-template-columns:1fr 1fr}
+.image-box{height:175px}
+.hero{padding:35px 15px}
+.container{padding-left:12px;padding-right:12px}
+.filter-btn{font-size:12px;padding:8px 11px}
+}
 </style></head><body><header>
 <div class="nav">
 <div class="logo">Deal<span>Nest</span></div>
@@ -59,43 +77,44 @@ footer p{font-size:13px;margin-top:6px}
 </header><section class="hero">
 <h1>Best Deals, All in One Place</h1>
 <p>Explore hand-picked fashion and electronics deals at attractive prices.</p>
-</section><main class="container">
-<h2 class="section-title">Today's Deals</h2><div class="filters">
+</section><main class="container"><h2 class="section-title">Today's Deals</h2><div class="filters">
 <button class="filter-btn active" data-category="all">All</button>
 <button class="filter-btn" data-category="electronics">Electronics</button>
 <button class="filter-btn" data-category="fashion">Fashion</button>
-</div><div class="products" id="productGrid"></div>
-</main><footer>
+</div><div class="products" id="productGrid"></div></main><footer>
 <strong>DealNest</strong>
 <p>As an Amazon Associate I earn from qualifying purchases.</p>
 <p>Deals and offers collected in one place. Prices and availability may change on the retailer's website.</p>
 </footer><script>
+
 const products=[
+
 ["electronics","Beige Wireless Headphones","Stylish over-ear wireless headphones for everyday listening.","1,499","4,999","70","B07JhO2jv"],
+
 ["electronics","Black Wireless Headphones","Comfortable wireless headphones with a sleek black design.","1,999","5,999","67","B0dHTvgRT"],
+
 ["electronics","Premium Black Headphones","Modern over-ear headphones designed for daily use.","1,799","5,999","70","B0838Xbbp"],
+
 ["electronics","Brown Smartwatch","Smartwatch with a round display and stylish brown strap.","1,399","6,999","80","B03FF7On9"],
+
 ["electronics","Gold Mesh Smartwatch","Elegant round smartwatch with a gold-tone mesh strap.","1,899","4,999","62","B0fJWNIGt"],
+
 ["electronics","Black Metal Smartwatch","Classic black metal-strap smartwatch for everyday wear.","1,999","5,999","67","B06qFj7j7"],
+
 ["fashion","Light Blue Overshirt & Trousers","Relaxed light-blue shirt paired with wide casual trousers.","656","1,999","67","B0i1x1bts"],
+
 ["fashion","Pink Plaid Overshirt","Casual pink plaid overshirt with a relaxed everyday fit.","999","1,599","38","B04tOgvLh"],
+
 ["fashion","Beige & Pink T-Shirt Combo","Minimal casual T-shirts in soft beige and pink shades.","1,299","4,399","70","B06jOPGHk"],
-["fashion","White Wide-Leg Jeans","Clean white wide-leg denim for a relaxed modern look.","664","1,299","49","B08HqUIjl"],
-["fashion","Green Sweatshirt & Cream Pants","Relaxed sweatshirt and wide cream-pants casual outfit.","499","1,999","75","B07qv0jqx"],
-["fashion","Loose-Fit Multi-Color Pants","Relaxed-fit casual pants available in multiple neutral colors.","474","1,999","76","B02GeYNnr"],
-["fashion","Cream Knit Sweater","Soft-looking cream sweater with a simple everyday design.","899","2,699","67","B0c7OjaLg"],
-["fashion","1984 Raglan T-Shirt","Statement raglan T-shirt with a relaxed casual silhouette.","453","1,299","65","B0jl6SXec"],
-["fashion","Black Wide-Leg Jeans","Relaxed black wide-leg jeans for a clean streetwear look.","854","1,999","57","B02JhWW4P"],
-["fashion","Black Relaxed Pants","Simple black relaxed-fit pants for everyday casual outfits.","723","1,999","64","B0bcYvJ04"],
-["fashion","Grey Relaxed Jeans","Relaxed grey jeans with a comfortable everyday fit.","499","1,999","75","B0901OspN"],
-["fashion","Dark Green Overshirt","Dark green casual overshirt with a versatile layered look.","369","1,899","81","B0fAhVQha"],
-["fashion","3 Basic T-Shirt Set","Simple basic T-shirts in versatile neutral colors.","899","1,999","55","B06BBgVem"],
-["fashion","XENOVAURBAN Black + White T-Shirt Combo","Combo of two solid-color T-shirts in black and white.","799","1,999","60","B05OgS3qI"]
+
+["fashion","White Wide-Leg Jeans","Clean white wide-leg denim for a relaxed modern look.","664","1,299","49","B08HqUIjl"]
+
 ];
 
 const grid=document.getElementById("productGrid");
 
 products.forEach((p,i)=>{
+
 const category=p[0];
 const name=p[1];
 const description=p[2];
@@ -103,67 +122,102 @@ const price=p[3];
 const oldPrice=p[4];
 const discount=p[5];
 const asin=p[6];
+
 const number=String(i+1).padStart(2,"0");
 
 const card=document.createElement("article");
+
 card.className="card";
 card.dataset.category=category;
 card.dataset.name=name.toLowerCase();
 
 card.innerHTML=`
+
 <div class="image-box">
 <span class="badge">${discount}% OFF</span>
 <img src="product-${number}.jpg" alt="${name}" loading="lazy"
 onerror="this.style.display='none';this.parentElement.style.background='#e5e5e5';">
 </div>
+
 <div class="card-body">
+
 <div class="category">${category}</div>
+
 <h3>${name}</h3>
+
 <p class="desc">${description}</p>
+
 <div class="price-row">
 <span class="price">₹${price}</span>
 <span class="old-price">₹${oldPrice}</span>
 <span class="discount">${discount}% OFF</span>
 </div>
+
 <a class="shop-btn" href="https://link.amazon/${asin}" target="_blank" rel="nofollow sponsored noopener">Shop Now</a>
-</div>`;
+
+</div>
+`;
+
 grid.appendChild(card);
+
 });
 
 const searchInput=document.getElementById("searchInput");
 const buttons=document.querySelectorAll(".filter-btn");
+
 const emptyState=document.createElement("div");
 emptyState.className="empty";
 emptyState.textContent="No products found.";
+
 grid.appendChild(emptyState);
 
 let activeCategory="all";
 
 function filterProducts(){
+
 const query=searchInput.value.trim().toLowerCase();
+
 let visible=0;
 
 document.querySelectorAll(".card").forEach(card=>{
-const categoryMatch=activeCategory==="all"||card.dataset.category===activeCategory;
-const searchMatch=card.textContent.toLowerCase().includes(query);
 
-card.style.display=categoryMatch&&searchMatch?"flex":"none";
-if(categoryMatch&&searchMatch)visible++;
+const categoryMatch=
+activeCategory==="all" ||
+card.dataset.category===activeCategory;
+
+const searchMatch=
+card.textContent.toLowerCase().includes(query);
+
+card.style.display=
+categoryMatch && searchMatch ? "flex" : "none";
+
+if(categoryMatch && searchMatch) visible++;
+
 });
 
 emptyState.style.display=visible===0?"block":"none";
+
 }
 
 buttons.forEach(button=>{
+
 button.addEventListener("click",()=>{
+
 buttons.forEach(btn=>btn.classList.remove("active"));
+
 button.classList.add("active");
+
 activeCategory=button.dataset.category;
+
 filterProducts();
+
 });
+
 });
 
 searchInput.addEventListener("input",filterProducts);
+
 filterProducts();
+
 </script></body>
 </html>
